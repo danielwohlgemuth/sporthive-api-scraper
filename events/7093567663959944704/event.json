@@ -1,0 +1,36 @@
+{
+  "id": "7093567663959944704",
+  "countryCode": "PY",
+  "name": "Tape Ruvicha",
+  "date": "2023-08-06T00:00:00+00:00",
+  "displayDate": "8/6/2023",
+  "city": "Asunci\u00f3n",
+  "activity": "Running",
+  "activityType": 1,
+  "lastUpdate": "2023-08-06T00:00:00+00:00",
+  "hideIndividualDetails": false,
+  "enableCertificate": false,
+  "enableTeamCertificate": false,
+  "showGenderOnOverview": true,
+  "showCountryOnOverview": false,
+  "unitSystem": 1,
+  "useFinishTime": 1,
+  "roundTime": 1,
+  "autoCalculatePositions": 0,
+  "config": {
+    "allowResultsDownload": false,
+    "showCityOnOverview": false,
+    "showTeamsOnOverview": false,
+    "calculateSpeedCumilative": false,
+    "showScoreOnOverview": false
+  },
+  "customContent": {},
+  "organizations": [],
+  "eventMode": 1,
+  "totalParticipants": 421,
+  "hidden": false,
+  "source": 1,
+  "lastUploadLogVideos": {
+    "uploadResult": 0
+  }
+}

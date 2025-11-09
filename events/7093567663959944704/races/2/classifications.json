@@ -1,0 +1,2654 @@
+[
+  {
+    "athlete": {
+      "id": "0",
+      "name": "RODOLFO RIVEROS",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998179328",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "934",
+      "bibForUrl": "934",
+      "category": "General Caballeros 10K",
+      "rank": 1,
+      "genderRank": 1,
+      "categoryRank": 1,
+      "gunTime": "00:33:15",
+      "chipTime": "00:33:12",
+      "primaryDisplayTime": "00:33:15",
+      "speedInKmh": 0.0,
+      "name": "RODOLFO RIVEROS",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:33:12",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 1995,
+      "chipTimeInSec": 1992,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JOSE LUIS GIMENEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998179584",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "926",
+      "bibForUrl": "926",
+      "category": "General Caballeros 10K",
+      "rank": 2,
+      "genderRank": 2,
+      "categoryRank": 2,
+      "gunTime": "00:39:39",
+      "chipTime": "00:39:39",
+      "primaryDisplayTime": "00:39:39",
+      "speedInKmh": 0.0,
+      "name": "JOSE LUIS GIMENEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:39:39",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2379,
+      "chipTimeInSec": 2379,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ROLANDO ROMERO",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998179840",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "994",
+      "bibForUrl": "994",
+      "category": "General Caballeros 10K",
+      "rank": 3,
+      "genderRank": 3,
+      "categoryRank": 3,
+      "gunTime": "00:40:48",
+      "chipTime": "00:40:44",
+      "primaryDisplayTime": "00:40:48",
+      "speedInKmh": 0.0,
+      "name": "ROLANDO ROMERO",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:40:44",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2448,
+      "chipTimeInSec": 2444,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ISRAEL OCAMPOS",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998180096",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "950",
+      "bibForUrl": "950",
+      "category": "M -  Cat. 30-34",
+      "rank": 4,
+      "genderRank": 4,
+      "categoryRank": 1,
+      "gunTime": "00:41:22",
+      "chipTime": "00:41:18",
+      "primaryDisplayTime": "00:41:22",
+      "speedInKmh": 0.0,
+      "name": "ISRAEL OCAMPOS",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:41:18",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2482,
+      "chipTimeInSec": 2478,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "SERGIO CUELLO",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998180352",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "929",
+      "bibForUrl": "929",
+      "category": "M -  Cat. 50-54",
+      "rank": 5,
+      "genderRank": 5,
+      "categoryRank": 1,
+      "gunTime": "00:41:37",
+      "chipTime": "00:41:11",
+      "primaryDisplayTime": "00:41:37",
+      "speedInKmh": 0.0,
+      "name": "SERGIO CUELLO",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:41:11",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2497,
+      "chipTimeInSec": 2471,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "LIZ PAOLA GONZALEZ DUARTE",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998180608",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "910",
+      "bibForUrl": "910",
+      "category": "General Colaboradores Damas 10K",
+      "rank": 6,
+      "genderRank": 1,
+      "categoryRank": 1,
+      "gunTime": "00:41:49",
+      "chipTime": "00:41:47",
+      "primaryDisplayTime": "00:41:49",
+      "speedInKmh": 0.0,
+      "name": "LIZ PAOLA GONZALEZ DUARTE",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:41:47",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2509,
+      "chipTimeInSec": 2507,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "HUGO DIAZ NEGRO VELOZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998180864",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "918",
+      "bibForUrl": "918",
+      "category": "M -  Cat. 50-54",
+      "rank": 7,
+      "genderRank": 6,
+      "categoryRank": 2,
+      "gunTime": "00:41:55",
+      "chipTime": "00:41:55",
+      "primaryDisplayTime": "00:41:55",
+      "speedInKmh": 0.0,
+      "name": "HUGO DIAZ NEGRO VELOZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:41:55",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2515,
+      "chipTimeInSec": 2515,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "CARLOS KNOPFELMACHER",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998181120",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "966",
+      "bibForUrl": "966",
+      "category": "M -  Cat. 60-64",
+      "rank": 8,
+      "genderRank": 7,
+      "categoryRank": 1,
+      "gunTime": "00:43:11",
+      "chipTime": "00:43:10",
+      "primaryDisplayTime": "00:43:11",
+      "speedInKmh": 0.0,
+      "name": "CARLOS KNOPFELMACHER",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:43:10",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2591,
+      "chipTimeInSec": 2590,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "FABIAN ROTH",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998181376",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "942",
+      "bibForUrl": "942",
+      "category": "M -  Cat. 20-24",
+      "rank": 9,
+      "genderRank": 8,
+      "categoryRank": 1,
+      "gunTime": "00:44:15",
+      "chipTime": "00:43:49",
+      "primaryDisplayTime": "00:44:15",
+      "speedInKmh": 0.0,
+      "name": "FABIAN ROTH",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:43:49",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2655,
+      "chipTimeInSec": 2629,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JOSE AYALA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998181632",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "949",
+      "bibForUrl": "949",
+      "category": "M -  Cat. 35-39",
+      "rank": 10,
+      "genderRank": 9,
+      "categoryRank": 1,
+      "gunTime": "00:44:21",
+      "chipTime": "00:44:18",
+      "primaryDisplayTime": "00:44:21",
+      "speedInKmh": 0.0,
+      "name": "JOSE AYALA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:44:18",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2661,
+      "chipTimeInSec": 2658,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "CAMILA VARGAS DE GASPERI",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998181888",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "909",
+      "bibForUrl": "909",
+      "category": "General Damas 10K",
+      "rank": 11,
+      "genderRank": 2,
+      "categoryRank": 1,
+      "gunTime": "00:45:21",
+      "chipTime": "00:45:14",
+      "primaryDisplayTime": "00:45:21",
+      "speedInKmh": 0.0,
+      "name": "CAMILA VARGAS DE GASPERI",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:45:14",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2721,
+      "chipTimeInSec": 2714,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ELIAS ESEQUIEL ROLON ESPINOLA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998182144",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "992",
+      "bibForUrl": "992",
+      "category": "M -  Cat. 30-34",
+      "rank": 12,
+      "genderRank": 10,
+      "categoryRank": 2,
+      "gunTime": "00:45:48",
+      "chipTime": "00:44:54",
+      "primaryDisplayTime": "00:45:48",
+      "speedInKmh": 0.0,
+      "name": "ELIAS ESEQUIEL ROLON ESPINOLA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:44:54",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2748,
+      "chipTimeInSec": 2694,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "DERLIS GUSTAVO RAMON PAREDES CUANDU",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998182400",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "969",
+      "bibForUrl": "969",
+      "category": "General Colaboradores Caballeros 10K",
+      "rank": 13,
+      "genderRank": 11,
+      "categoryRank": 1,
+      "gunTime": "00:45:49",
+      "chipTime": "00:45:43",
+      "primaryDisplayTime": "00:45:49",
+      "speedInKmh": 0.0,
+      "name": "DERLIS GUSTAVO RAMON PAREDES CUANDU",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:45:43",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2749,
+      "chipTimeInSec": 2743,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "RENE VILLAMAYOR ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998182656",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "911",
+      "bibForUrl": "911",
+      "category": "M -  Cat. 45-49",
+      "rank": 14,
+      "genderRank": 12,
+      "categoryRank": 1,
+      "gunTime": "00:46:08",
+      "chipTime": "00:46:06",
+      "primaryDisplayTime": "00:46:08",
+      "speedInKmh": 0.0,
+      "name": "RENE VILLAMAYOR ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:46:06",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2768,
+      "chipTimeInSec": 2766,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "CARLOS RAFAEL ARCA BENEGAS ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998182912",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "980",
+      "bibForUrl": "980",
+      "category": "M -  Cat. 30-34",
+      "rank": 15,
+      "genderRank": 13,
+      "categoryRank": 3,
+      "gunTime": "00:46:54",
+      "chipTime": "00:46:44",
+      "primaryDisplayTime": "00:46:54",
+      "speedInKmh": 0.0,
+      "name": "CARLOS RAFAEL ARCA BENEGAS ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:46:44",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2814,
+      "chipTimeInSec": 2804,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "TOMONORI NAKAMACHI",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998183168",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "932",
+      "bibForUrl": "932",
+      "category": "M -  Cat. 40-44",
+      "rank": 16,
+      "genderRank": 14,
+      "categoryRank": 1,
+      "gunTime": "00:48:02",
+      "chipTime": "00:47:44",
+      "primaryDisplayTime": "00:48:02",
+      "speedInKmh": 0.0,
+      "name": "TOMONORI NAKAMACHI",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:47:44",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2882,
+      "chipTimeInSec": 2864,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "SILVIO JOSE DA ROCHA ALVES JUNIOR",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998183424",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "951",
+      "bibForUrl": "951",
+      "category": "M -  Cat. 50-54",
+      "rank": 17,
+      "genderRank": 15,
+      "categoryRank": 3,
+      "gunTime": "00:48:19",
+      "chipTime": "00:48:10",
+      "primaryDisplayTime": "00:48:19",
+      "speedInKmh": 0.0,
+      "name": "SILVIO JOSE DA ROCHA ALVES JUNIOR",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:48:10",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2899,
+      "chipTimeInSec": 2890,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "VICTOR GONZALEZ VILLASANTI",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998183680",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "982",
+      "bibForUrl": "982",
+      "category": "M -  Cat. 30-34",
+      "rank": 18,
+      "genderRank": 16,
+      "categoryRank": 4,
+      "gunTime": "00:48:20",
+      "chipTime": "00:48:14",
+      "primaryDisplayTime": "00:48:20",
+      "speedInKmh": 0.0,
+      "name": "VICTOR GONZALEZ VILLASANTI",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:48:14",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2900,
+      "chipTimeInSec": 2894,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "NURIA NOELIA  PEREZ AIVAS",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998183936",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "904",
+      "bibForUrl": "904",
+      "category": "General Damas 10K",
+      "rank": 19,
+      "genderRank": 3,
+      "categoryRank": 2,
+      "gunTime": "00:48:27",
+      "chipTime": "00:48:26",
+      "primaryDisplayTime": "00:48:27",
+      "speedInKmh": 0.0,
+      "name": "NURIA NOELIA  PEREZ AIVAS",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:48:26",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2907,
+      "chipTimeInSec": 2906,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "AUGUSTO RAMON MOSQUEIRA SANCHEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998184192",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "990",
+      "bibForUrl": "990",
+      "category": "M -  Cat. 55-59",
+      "rank": 20,
+      "genderRank": 17,
+      "categoryRank": 1,
+      "gunTime": "00:48:56",
+      "chipTime": "00:48:55",
+      "primaryDisplayTime": "00:48:56",
+      "speedInKmh": 0.0,
+      "name": "AUGUSTO RAMON MOSQUEIRA SANCHEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:48:55",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2936,
+      "chipTimeInSec": 2935,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "DARIO ISMAEL FRANCO ORTIZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998184448",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "908",
+      "bibForUrl": "908",
+      "category": "General Colaboradores Caballeros 10K",
+      "rank": 21,
+      "genderRank": 18,
+      "categoryRank": 2,
+      "gunTime": "00:49:01",
+      "chipTime": "00:48:59",
+      "primaryDisplayTime": "00:49:01",
+      "speedInKmh": 0.0,
+      "name": "DARIO ISMAEL FRANCO ORTIZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:48:59",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2941,
+      "chipTimeInSec": 2939,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "FEDERICO SCHUBEIUS",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998184704",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "915",
+      "bibForUrl": "915",
+      "category": "M -  Cat. 20-24",
+      "rank": 22,
+      "genderRank": 19,
+      "categoryRank": 2,
+      "gunTime": "00:49:12",
+      "chipTime": "00:48:51",
+      "primaryDisplayTime": "00:49:12",
+      "speedInKmh": 0.0,
+      "name": "FEDERICO SCHUBEIUS",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:48:51",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2952,
+      "chipTimeInSec": 2931,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "CARLOS ALBERTO SOSA VERA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998184960",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "914",
+      "bibForUrl": "914",
+      "category": "M -  Cat. 60-64",
+      "rank": 23,
+      "genderRank": 20,
+      "categoryRank": 2,
+      "gunTime": "00:49:28",
+      "chipTime": "00:49:25",
+      "primaryDisplayTime": "00:49:28",
+      "speedInKmh": 0.0,
+      "name": "CARLOS ALBERTO SOSA VERA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:49:25",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2968,
+      "chipTimeInSec": 2965,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "GABRIEL PENA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998185216",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "945",
+      "bibForUrl": "945",
+      "category": "M -  Cat. 35-39",
+      "rank": 24,
+      "genderRank": 21,
+      "categoryRank": 2,
+      "gunTime": "00:49:41",
+      "chipTime": "00:49:35",
+      "primaryDisplayTime": "00:49:41",
+      "speedInKmh": 0.0,
+      "name": "GABRIEL PENA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:49:35",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2981,
+      "chipTimeInSec": 2975,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "SEGUNDO ESTEBAN TRINIDAD JACQUET",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998185472",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "970",
+      "bibForUrl": "970",
+      "category": "M -  Cat. 45-49",
+      "rank": 25,
+      "genderRank": 22,
+      "categoryRank": 2,
+      "gunTime": "00:49:43",
+      "chipTime": "00:49:38",
+      "primaryDisplayTime": "00:49:43",
+      "speedInKmh": 0.0,
+      "name": "SEGUNDO ESTEBAN TRINIDAD JACQUET",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:49:38",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 2983,
+      "chipTimeInSec": 2978,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "GUSTAVO J. R. QUINONEZ C.",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998185728",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "917",
+      "bibForUrl": "917",
+      "category": "M -  Cat. 45-49",
+      "rank": 26,
+      "genderRank": 23,
+      "categoryRank": 3,
+      "gunTime": "00:50:15",
+      "chipTime": "00:50:12",
+      "primaryDisplayTime": "00:50:15",
+      "speedInKmh": 0.0,
+      "name": "GUSTAVO J. R. QUINONEZ C.",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:50:12",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3015,
+      "chipTimeInSec": 3012,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JORGE ROA ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998185984",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "995",
+      "bibForUrl": "995",
+      "category": "M -  Cat. 35-39",
+      "rank": 27,
+      "genderRank": 24,
+      "categoryRank": 3,
+      "gunTime": "00:50:21",
+      "chipTime": "00:50:12",
+      "primaryDisplayTime": "00:50:21",
+      "speedInKmh": 0.0,
+      "name": "JORGE ROA ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:50:12",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3021,
+      "chipTimeInSec": 3012,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ELISEO LAURO",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998186240",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "943",
+      "bibForUrl": "943",
+      "category": "M -  Cat. 20-24",
+      "rank": 28,
+      "genderRank": 25,
+      "categoryRank": 3,
+      "gunTime": "00:50:47",
+      "chipTime": "00:50:27",
+      "primaryDisplayTime": "00:50:47",
+      "speedInKmh": 0.0,
+      "name": "ELISEO LAURO",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:50:27",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3047,
+      "chipTimeInSec": 3027,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ANTONIO RUBEN PASCALE ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998186496",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "998",
+      "bibForUrl": "998",
+      "category": "M -  Cat. 35-39",
+      "rank": 29,
+      "genderRank": 26,
+      "categoryRank": 4,
+      "gunTime": "00:51:35",
+      "chipTime": "00:50:51",
+      "primaryDisplayTime": "00:51:35",
+      "speedInKmh": 0.0,
+      "name": "ANTONIO RUBEN PASCALE ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:50:51",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3095,
+      "chipTimeInSec": 3051,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "GABRIELA AGUILAR SAMANIEGO",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998186752",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "920",
+      "bibForUrl": "920",
+      "category": "General Damas 10K",
+      "rank": 30,
+      "genderRank": 4,
+      "categoryRank": 3,
+      "gunTime": "00:51:42",
+      "chipTime": "00:51:39",
+      "primaryDisplayTime": "00:51:42",
+      "speedInKmh": 0.0,
+      "name": "GABRIELA AGUILAR SAMANIEGO",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:51:39",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3102,
+      "chipTimeInSec": 3099,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JORGE ARNALDO FERNANDEZ ECHEVERRIA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998187008",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "944",
+      "bibForUrl": "944",
+      "category": "M -  Cat. 40-44",
+      "rank": 31,
+      "genderRank": 27,
+      "categoryRank": 2,
+      "gunTime": "00:51:49",
+      "chipTime": "00:51:42",
+      "primaryDisplayTime": "00:51:49",
+      "speedInKmh": 0.0,
+      "name": "JORGE ARNALDO FERNANDEZ ECHEVERRIA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:51:42",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3109,
+      "chipTimeInSec": 3102,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ANDERSON SANTOS DE SOUZA ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998187264",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "921",
+      "bibForUrl": "921",
+      "category": "M -  Cat. 45-49",
+      "rank": 32,
+      "genderRank": 28,
+      "categoryRank": 4,
+      "gunTime": "00:52:20",
+      "chipTime": "00:52:13",
+      "primaryDisplayTime": "00:52:20",
+      "speedInKmh": 0.0,
+      "name": "ANDERSON SANTOS DE SOUZA ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:52:13",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3140,
+      "chipTimeInSec": 3133,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "MIGUEL ANGEL BENITEZ FERNANDEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998187520",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "989",
+      "bibForUrl": "989",
+      "category": "M -  Cat. 45-49",
+      "rank": 33,
+      "genderRank": 29,
+      "categoryRank": 5,
+      "gunTime": "00:52:55",
+      "chipTime": "00:52:49",
+      "primaryDisplayTime": "00:52:55",
+      "speedInKmh": 0.0,
+      "name": "MIGUEL ANGEL BENITEZ FERNANDEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:52:49",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3175,
+      "chipTimeInSec": 3169,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "CRISTHIAN ARIEL INSAURRALDE CABALLER",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998187776",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "967",
+      "bibForUrl": "967",
+      "category": "M -  Cat. 45-49",
+      "rank": 34,
+      "genderRank": 30,
+      "categoryRank": 6,
+      "gunTime": "00:53:00",
+      "chipTime": "00:52:56",
+      "primaryDisplayTime": "00:53:00",
+      "speedInKmh": 0.0,
+      "name": "CRISTHIAN ARIEL INSAURRALDE CABALLER",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:52:56",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3180,
+      "chipTimeInSec": 3176,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "CLAUDIA MARIA SOLAECHE MELGAREJO",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998188032",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "906",
+      "bibForUrl": "906",
+      "category": "General Colaboradores Damas 10K",
+      "rank": 35,
+      "genderRank": 5,
+      "categoryRank": 2,
+      "gunTime": "00:53:07",
+      "chipTime": "00:53:07",
+      "primaryDisplayTime": "00:53:07",
+      "speedInKmh": 0.0,
+      "name": "CLAUDIA MARIA SOLAECHE MELGAREJO",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:53:07",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3187,
+      "chipTimeInSec": 3187,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "GABRIELA MARTINEZ ILSEMANN",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998188288",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "902",
+      "bibForUrl": "902",
+      "category": "F -  Cat. 35-39",
+      "rank": 36,
+      "genderRank": 6,
+      "categoryRank": 1,
+      "gunTime": "00:53:16",
+      "chipTime": "00:53:13",
+      "primaryDisplayTime": "00:53:16",
+      "speedInKmh": 0.0,
+      "name": "GABRIELA MARTINEZ ILSEMANN",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:53:13",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3196,
+      "chipTimeInSec": 3193,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "BRYAN B LEE",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998188544",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "941",
+      "bibForUrl": "941",
+      "category": "M -  Cat. 45-49",
+      "rank": 37,
+      "genderRank": 31,
+      "categoryRank": 7,
+      "gunTime": "00:53:29",
+      "chipTime": "00:52:44",
+      "primaryDisplayTime": "00:53:29",
+      "speedInKmh": 0.0,
+      "name": "BRYAN B LEE",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:52:44",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3209,
+      "chipTimeInSec": 3164,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "HUGO ALFREDO PAJES SANCHEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998188800",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "901",
+      "bibForUrl": "901",
+      "category": "General Colaboradores Caballeros 10K",
+      "rank": 38,
+      "genderRank": 32,
+      "categoryRank": 3,
+      "gunTime": "00:53:41",
+      "chipTime": "00:53:37",
+      "primaryDisplayTime": "00:53:41",
+      "speedInKmh": 0.0,
+      "name": "HUGO ALFREDO PAJES SANCHEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:53:37",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3221,
+      "chipTimeInSec": 3217,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JUAN CARLOS GONZALEZ FERNANDEZ ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998189056",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "922",
+      "bibForUrl": "922",
+      "category": "M -  Cat. 50-54",
+      "rank": 39,
+      "genderRank": 33,
+      "categoryRank": 4,
+      "gunTime": "00:53:45",
+      "chipTime": "00:53:41",
+      "primaryDisplayTime": "00:53:45",
+      "speedInKmh": 0.0,
+      "name": "JUAN CARLOS GONZALEZ FERNANDEZ ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:53:41",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3225,
+      "chipTimeInSec": 3221,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "SEBASTIAN MORAN ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998189312",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "931",
+      "bibForUrl": "931",
+      "category": "M -  Cat. 25-29",
+      "rank": 40,
+      "genderRank": 34,
+      "categoryRank": 1,
+      "gunTime": "00:54:02",
+      "chipTime": "00:49:03",
+      "primaryDisplayTime": "00:54:02",
+      "speedInKmh": 0.0,
+      "name": "SEBASTIAN MORAN ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:49:03",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3242,
+      "chipTimeInSec": 2943,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ALBERTO FRANCISCO TORRES SANTA CRUZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998189568",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "905",
+      "bibForUrl": "905",
+      "category": "M -  Cat. 45-49",
+      "rank": 41,
+      "genderRank": 35,
+      "categoryRank": 8,
+      "gunTime": "00:54:04",
+      "chipTime": "00:53:51",
+      "primaryDisplayTime": "00:54:04",
+      "speedInKmh": 0.0,
+      "name": "ALBERTO FRANCISCO TORRES SANTA CRUZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:53:51",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3244,
+      "chipTimeInSec": 3231,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "LEONARDO RODRIGUEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998189824",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "939",
+      "bibForUrl": "939",
+      "category": "M -  Cat. 35-39",
+      "rank": 42,
+      "genderRank": 36,
+      "categoryRank": 5,
+      "gunTime": "00:55:04",
+      "chipTime": "00:55:04",
+      "primaryDisplayTime": "00:55:04",
+      "speedInKmh": 0.0,
+      "name": "LEONARDO RODRIGUEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:55:04",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3304,
+      "chipTimeInSec": 3304,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "PEDRO LEON",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998190080",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "986",
+      "bibForUrl": "986",
+      "category": "M -  Cat. 40-44",
+      "rank": 43,
+      "genderRank": 37,
+      "categoryRank": 3,
+      "gunTime": "00:56:07",
+      "chipTime": "00:55:59",
+      "primaryDisplayTime": "00:56:07",
+      "speedInKmh": 0.0,
+      "name": "PEDRO LEON",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:55:59",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3367,
+      "chipTimeInSec": 3359,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ROCOO LOPEZ SALINAS",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998190336",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "993",
+      "bibForUrl": "993",
+      "category": "F -  Cat. 35-39",
+      "rank": 44,
+      "genderRank": 7,
+      "categoryRank": 2,
+      "gunTime": "00:56:18",
+      "chipTime": "00:56:07",
+      "primaryDisplayTime": "00:56:18",
+      "speedInKmh": 0.0,
+      "name": "ROCOO LOPEZ SALINAS",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:56:07",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3378,
+      "chipTimeInSec": 3367,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JUAN CABALLERO",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998190592",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "947",
+      "bibForUrl": "947",
+      "category": "M -  Cat. 60-64",
+      "rank": 45,
+      "genderRank": 38,
+      "categoryRank": 3,
+      "gunTime": "00:57:24",
+      "chipTime": "00:57:18",
+      "primaryDisplayTime": "00:57:24",
+      "speedInKmh": 0.0,
+      "name": "JUAN CABALLERO",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:57:18",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3444,
+      "chipTimeInSec": 3438,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "PATRICIA PEREIRA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998190848",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "984",
+      "bibForUrl": "984",
+      "category": "F -  Cat. 35-39",
+      "rank": 46,
+      "genderRank": 8,
+      "categoryRank": 3,
+      "gunTime": "00:57:29",
+      "chipTime": "00:57:20",
+      "primaryDisplayTime": "00:57:29",
+      "speedInKmh": 0.0,
+      "name": "PATRICIA PEREIRA",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:57:20",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3449,
+      "chipTimeInSec": 3440,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "YENI CAROLINA VILLALBA ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998191104",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "923",
+      "bibForUrl": "923",
+      "category": "F -  Cat. 35-39",
+      "rank": 47,
+      "genderRank": 9,
+      "categoryRank": 4,
+      "gunTime": "00:57:56",
+      "chipTime": "00:57:52",
+      "primaryDisplayTime": "00:57:56",
+      "speedInKmh": 0.0,
+      "name": "YENI CAROLINA VILLALBA ",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:57:52",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3476,
+      "chipTimeInSec": 3472,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "MIGUEL FERNANDEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998191360",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "916",
+      "bibForUrl": "916",
+      "category": "M -  Cat. 35-39",
+      "rank": 48,
+      "genderRank": 39,
+      "categoryRank": 6,
+      "gunTime": "00:57:59",
+      "chipTime": "00:57:53",
+      "primaryDisplayTime": "00:57:59",
+      "speedInKmh": 0.0,
+      "name": "MIGUEL FERNANDEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:57:53",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3479,
+      "chipTimeInSec": 3473,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "DANIEL NARVAEZ ACOSTA ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998191616",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "940",
+      "bibForUrl": "940",
+      "category": "M -  Cat. 45-49",
+      "rank": 49,
+      "genderRank": 40,
+      "categoryRank": 9,
+      "gunTime": "00:58:07",
+      "chipTime": "00:57:21",
+      "primaryDisplayTime": "00:58:07",
+      "speedInKmh": 0.0,
+      "name": "DANIEL NARVAEZ ACOSTA ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:57:21",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3487,
+      "chipTimeInSec": 3441,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "CARLOS ALBERTO BARRAIL CHIRIANI ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998191872",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "935",
+      "bibForUrl": "935",
+      "category": "M -  Cat. 35-39",
+      "rank": 50,
+      "genderRank": 41,
+      "categoryRank": 7,
+      "gunTime": "00:58:40",
+      "chipTime": "00:58:13",
+      "primaryDisplayTime": "00:58:40",
+      "speedInKmh": 0.0,
+      "name": "CARLOS ALBERTO BARRAIL CHIRIANI ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:58:13",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3520,
+      "chipTimeInSec": 3493,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JUAN PABLO ARRUA SIMBRON",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998192128",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "991",
+      "bibForUrl": "991",
+      "category": "M -  Cat. +70",
+      "rank": 51,
+      "genderRank": 42,
+      "categoryRank": 1,
+      "gunTime": "00:58:57",
+      "chipTime": "00:58:51",
+      "primaryDisplayTime": "00:58:57",
+      "speedInKmh": 0.0,
+      "name": "JUAN PABLO ARRUA SIMBRON",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:58:51",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3537,
+      "chipTimeInSec": 3531,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "MARIA ELENA CABRAL GIBERNAU ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998192384",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "946",
+      "bibForUrl": "946",
+      "category": "F -  Cat. 25-29",
+      "rank": 52,
+      "genderRank": 10,
+      "categoryRank": 1,
+      "gunTime": "00:59:48",
+      "chipTime": "00:59:39",
+      "primaryDisplayTime": "00:59:48",
+      "speedInKmh": 0.0,
+      "name": "MARIA ELENA CABRAL GIBERNAU ",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "00:59:39",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3588,
+      "chipTimeInSec": 3579,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ROQUE CANDIA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998192640",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "913",
+      "bibForUrl": "913",
+      "category": "M -  Cat. 65-69",
+      "rank": 53,
+      "genderRank": 43,
+      "categoryRank": 1,
+      "gunTime": "01:01:37",
+      "chipTime": "01:01:29",
+      "primaryDisplayTime": "01:01:37",
+      "speedInKmh": 0.0,
+      "name": "ROQUE CANDIA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:01:29",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3697,
+      "chipTimeInSec": 3689,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "FATIMA GRISELDA PASCALE AREVALO ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998192896",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "997",
+      "bibForUrl": "997",
+      "category": "F -  Cat. 30-34",
+      "rank": 54,
+      "genderRank": 11,
+      "categoryRank": 1,
+      "gunTime": "01:01:48",
+      "chipTime": "01:01:05",
+      "primaryDisplayTime": "01:01:48",
+      "speedInKmh": 0.0,
+      "name": "FATIMA GRISELDA PASCALE AREVALO ",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:01:05",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3708,
+      "chipTimeInSec": 3665,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "MABEL FERMINA VEGA DOMONGUEZ ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998193152",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "938",
+      "bibForUrl": "938",
+      "category": "F -  Cat. 60-64",
+      "rank": 55,
+      "genderRank": 12,
+      "categoryRank": 1,
+      "gunTime": "01:02:03",
+      "chipTime": "01:01:59",
+      "primaryDisplayTime": "01:02:03",
+      "speedInKmh": 0.0,
+      "name": "MABEL FERMINA VEGA DOMONGUEZ ",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:01:59",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3723,
+      "chipTimeInSec": 3719,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "MOISES MARCIAL MONGES GARCIA ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998193408",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "919",
+      "bibForUrl": "919",
+      "category": "M -  Cat. 20-24",
+      "rank": 56,
+      "genderRank": 44,
+      "categoryRank": 4,
+      "gunTime": "01:03:26",
+      "chipTime": "01:02:55",
+      "primaryDisplayTime": "01:03:26",
+      "speedInKmh": 0.0,
+      "name": "MOISES MARCIAL MONGES GARCIA ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:02:55",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3806,
+      "chipTimeInSec": 3775,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "FRANCISCO VALLEJOS",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998193664",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "996",
+      "bibForUrl": "996",
+      "category": "M -  Cat. 40-44",
+      "rank": 57,
+      "genderRank": 45,
+      "categoryRank": 4,
+      "gunTime": "01:03:51",
+      "chipTime": "01:03:16",
+      "primaryDisplayTime": "01:03:51",
+      "speedInKmh": 0.0,
+      "name": "FRANCISCO VALLEJOS",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:03:16",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3831,
+      "chipTimeInSec": 3796,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "REBECA MAIDANA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998193920",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "971",
+      "bibForUrl": "971",
+      "category": "F -  Cat. 15-19",
+      "rank": 58,
+      "genderRank": 13,
+      "categoryRank": 1,
+      "gunTime": "01:05:19",
+      "chipTime": "01:05:12",
+      "primaryDisplayTime": "01:05:19",
+      "speedInKmh": 0.0,
+      "name": "REBECA MAIDANA",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:05:12",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3919,
+      "chipTimeInSec": 3912,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "MAGDA TORCATT",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998194176",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "930",
+      "bibForUrl": "930",
+      "category": "F -  Cat. 40-44",
+      "rank": 59,
+      "genderRank": 14,
+      "categoryRank": 1,
+      "gunTime": "01:06:03",
+      "chipTime": "01:05:53",
+      "primaryDisplayTime": "01:06:03",
+      "speedInKmh": 0.0,
+      "name": "MAGDA TORCATT",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:05:53",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 3963,
+      "chipTimeInSec": 3953,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "DIEGO ARMANDO GARCIA FERNANDEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998194432",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "972",
+      "bibForUrl": "972",
+      "category": "M -  Cat. 30-34",
+      "rank": 60,
+      "genderRank": 46,
+      "categoryRank": 5,
+      "gunTime": "01:07:02",
+      "chipTime": "01:06:37",
+      "primaryDisplayTime": "01:07:02",
+      "speedInKmh": 0.0,
+      "name": "DIEGO ARMANDO GARCIA FERNANDEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:06:37",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 4022,
+      "chipTimeInSec": 3997,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "NERINA MATAYOSHI",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998194688",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "933",
+      "bibForUrl": "933",
+      "category": "F -  Cat. 25-29",
+      "rank": 61,
+      "genderRank": 15,
+      "categoryRank": 2,
+      "gunTime": "01:13:48",
+      "chipTime": "01:13:30",
+      "primaryDisplayTime": "01:13:48",
+      "speedInKmh": 0.0,
+      "name": "NERINA MATAYOSHI",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:13:30",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 4428,
+      "chipTimeInSec": 4410,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ANDREA CAMPI",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998194944",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "968",
+      "bibForUrl": "968",
+      "category": "F -  Cat. 35-39",
+      "rank": 62,
+      "genderRank": 16,
+      "categoryRank": 5,
+      "gunTime": "01:14:05",
+      "chipTime": "01:13:54",
+      "primaryDisplayTime": "01:14:05",
+      "speedInKmh": 0.0,
+      "name": "ANDREA CAMPI",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:13:54",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 4445,
+      "chipTimeInSec": 4434,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ANA AZCONA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998195200",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "927",
+      "bibForUrl": "927",
+      "category": "F -  Cat. 20-24",
+      "rank": 63,
+      "genderRank": 17,
+      "categoryRank": 1,
+      "gunTime": "01:15:07",
+      "chipTime": "01:15:07",
+      "primaryDisplayTime": "01:15:07",
+      "speedInKmh": 0.0,
+      "name": "ANA AZCONA",
+      "activityType": 0,
+      "gender": 2,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:15:07",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 4507,
+      "chipTimeInSec": 4507,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "TIMOTEO SAMUDIO",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998195456",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "936",
+      "bibForUrl": "936",
+      "category": "M -  Cat. 45-49",
+      "rank": 64,
+      "genderRank": 47,
+      "categoryRank": 10,
+      "gunTime": "01:17:14",
+      "chipTime": "01:17:01",
+      "primaryDisplayTime": "01:17:14",
+      "speedInKmh": 0.0,
+      "name": "TIMOTEO SAMUDIO",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:17:01",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 4634,
+      "chipTimeInSec": 4621,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "ROBERTO  MIRANDA PERALTA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998195712",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "903",
+      "bibForUrl": "903",
+      "category": "M -  Cat. +70",
+      "rank": 65,
+      "genderRank": 48,
+      "categoryRank": 2,
+      "gunTime": "01:20:16",
+      "chipTime": "01:19:51",
+      "primaryDisplayTime": "01:20:16",
+      "speedInKmh": 0.0,
+      "name": "ROBERTO  MIRANDA PERALTA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:19:51",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 4816,
+      "chipTimeInSec": 4791,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "HUGO MAIDANA",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998195968",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "948",
+      "bibForUrl": "948",
+      "category": "M -  Cat. 30-34",
+      "rank": 66,
+      "genderRank": 49,
+      "categoryRank": 6,
+      "gunTime": "01:23:38",
+      "chipTime": "01:23:23",
+      "primaryDisplayTime": "01:23:38",
+      "speedInKmh": 0.0,
+      "name": "HUGO MAIDANA",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:23:23",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 5018,
+      "chipTimeInSec": 5003,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "LUIS ENRIQUE SANABRIA COHENE",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998196224",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "907",
+      "bibForUrl": "907",
+      "category": "M -  Cat. 25-29",
+      "rank": 67,
+      "genderRank": 50,
+      "categoryRank": 2,
+      "gunTime": "01:25:54",
+      "chipTime": "01:25:09",
+      "primaryDisplayTime": "01:25:54",
+      "speedInKmh": 0.0,
+      "name": "LUIS ENRIQUE SANABRIA COHENE",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:25:09",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 5154,
+      "chipTimeInSec": 5109,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  },
+  {
+    "athlete": {
+      "id": "0",
+      "name": "JAIME COSETTI GOMEZ",
+      "birthYear": 0,
+      "numberOfClassifications": 0
+    },
+    "classification": {
+      "id": "7093934260998196480",
+      "eventId": "7093567663959944704",
+      "raceId": "2",
+      "bib": "987",
+      "bibForUrl": "987",
+      "category": "M -  Cat. 60-64",
+      "rank": 68,
+      "genderRank": 51,
+      "categoryRank": 4,
+      "gunTime": "01:26:09",
+      "chipTime": "01:26:08",
+      "primaryDisplayTime": "01:26:09",
+      "speedInKmh": 0.0,
+      "name": "JAIME COSETTI GOMEZ",
+      "activityType": 0,
+      "gender": 1,
+      "splits": [
+        {
+          "distanceInMeter": 0,
+          "cumulativeTime": "01:26:08",
+          "speedInKmh": 0.0,
+          "speedInKmhRaceAverage": 0.0,
+          "name": "10.0 km"
+        }
+      ],
+      "gunTimeInSec": 5169,
+      "chipTimeInSec": 5168,
+      "displayDistance": "10.0",
+      "qualified": false
+    }
+  }
+]
