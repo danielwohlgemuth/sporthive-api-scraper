@@ -1,0 +1,11 @@
+[project]
+name = "sporthive-api-scraper"
+version = "0.1.0"
+description = "Scrapes the Sporthive API for data."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib==3.10.7",
+    "pandas==2.3.3",
+    "requests==2.32.5",
+]
