@@ -1,0 +1,36 @@
+{
+  "id": "7391951574719236096",
+  "countryCode": "PY",
+  "name": "ASUNCI\u00d3N 2025",
+  "date": "2025-11-08T00:00:00+00:00",
+  "displayDate": "11/8/2025",
+  "city": "Asunci\u00f3n",
+  "activity": "Running",
+  "activityType": 1,
+  "lastUpdate": "2025-11-08T00:00:00+00:00",
+  "hideIndividualDetails": false,
+  "enableCertificate": false,
+  "enableTeamCertificate": false,
+  "showGenderOnOverview": true,
+  "showCountryOnOverview": false,
+  "unitSystem": 1,
+  "useFinishTime": 1,
+  "roundTime": 1,
+  "autoCalculatePositions": 0,
+  "config": {
+    "allowResultsDownload": false,
+    "showCityOnOverview": false,
+    "showTeamsOnOverview": false,
+    "calculateSpeedCumilative": false,
+    "showScoreOnOverview": false
+  },
+  "customContent": {},
+  "organizations": [],
+  "eventMode": 1,
+  "totalParticipants": 937,
+  "hidden": false,
+  "source": 1,
+  "lastUploadLogVideos": {
+    "uploadResult": 0
+  }
+}
