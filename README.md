@@ -8,7 +8,7 @@ The scraper is split into three main parts:
 
 - [scrape-event.py](scrape-event.py): Scrapes an event from the Sporthive API and stores it in a JSON files.
 - [analyze-event-race.py](analyze-event-race.py): Generates a distribution chart comparing race times between male and female participants, along with the combined results.
-- [interactive-analyzer.py](interactive-analyzer.py): Interactive analyzer app that allows you to analyze the data in a more interactive way.
+- [interactive-analyzer.py](interactive-analyzer.py): App that allows analyzing the data in a more interactive way.
 
 ![Corrida Teletón Itaú 2025 - 5K](/assets/corrida-teletón-itaú-2025-5k.png)
 
@@ -16,7 +16,7 @@ The scraper is split into three main parts:
 
 ## Pre-requisites
 - [uv](https://docs.astral.sh/uv/)
-- [Anaconda](https://www.anaconda.com/download) (Optional, to run jupyter notebooks)
+- [Anaconda](https://www.anaconda.com/download) (optional, used to run the jupyter notebooks)
 
 ## Usage
 
